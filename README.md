@@ -1,3 +1,3 @@
-# React + TypeScript + Vite + shadcn/ui
+# Portfolio - 2026
 
-This is a template for a new Vite project with React, TypeScript, and shadcn/ui.
+made using  Vite with React, TypeScript, and shadcn/ui.
